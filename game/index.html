@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stormglass Duels — lane cards where the weather flips every suit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage" aria-label="Stormglass Duels game table">
+  <section id="title-screen" class="screen"></section>
+  <section id="table-screen" class="screen hidden">
+    <aside id="hud"></aside>
+    <div id="board">
+      <div id="rival-row"></div>
+      <div id="lanes"></div>
+      <div id="player-row"></div>
+    </div>
+  </section>
+  <section id="overlay" class="hidden"></section>
+  <div id="floaters"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
